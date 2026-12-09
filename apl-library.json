@@ -1,20 +1,20 @@
 {
-  "name": "coola",
-  "package": "coola",
-  "version": "1.0.0",
-  "title": "مكتبة coola — مكتبة coola للغة APL للغة APL",
-  "description": "مكتبة coola للغة APL. كلمات عربية للغة APL تلف حزمة coola.",
-  "entry": "coola_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coola"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coola"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coola"
+ "name": "coola",
+ "package": "coola",
+ "version": "1.0.0",
+ "title": "مكتبة coola للغة APL",
+ "description": "مكتبة coola للغة APL. كلمات عربية للغة APL تلف حزمة coola.",
+ "entry": "coola_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coola"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coola"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coola"
 }
